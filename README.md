@@ -19,7 +19,7 @@ Her kanalda: `manifest.json` (en son sürüm) + o sürümün `.bin` dosyası.
 - Daha yeni sürüm varsa OLED'de ve web arayüzünde **"Yeni sürüm var"** yazar. **Kullanıcı onaylamadan yüklemez.**
 - Onaylanınca dosyayı indirir, boyutunu ve SHA-256 kodunu doğrular. Tutmazsa hiçbir şey değişmez.
 - Soğutma, çevirme ya da alarm sürerken yükleme yapılmaz. Isıtma kontrolü indirme sırasında da sürer.
-- Yeni yazılım ilk 60 sn sorunsuz çalışmazsa cihaz **eski sürüme kendiliğinden döner**.
+- Yeni yazılım ilk 5 dk sorunsuz çalışmazsa (çökme, yeniden başlama) cihaz **eski sürüme kendiliğinden döner**.
 - Manifest'teki `device` alanı cihazın adıyla aynı değilse yüklemez: Gray cihazına CKR yazılımı gitmez.
 
 ## Yeni sürüm yayınlama (sıra önemli)
