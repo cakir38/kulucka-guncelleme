@@ -1,8 +1,8 @@
 {
   "device": "CKR_KULUCKA",
-  "version": "2.4.1",
-  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v2.4.1.bin",
-  "size": 1546464,
-  "sha256": "4fb4308644cee4a43fc5a206786f15ac3c5e899ebc91871137aaf0437fca7486",
-  "notes": "DENEME: 2.4.0 + daha koyu oto karartma. Sorun olursa kanaldan kaldirilacak."
+  "version": "2.4.2",
+  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v2.4.2.bin",
+  "size": 1546672,
+  "sha256": "14c228a1f431331499567c7805c7a619b45b3cd376b73122165ba233a4537dbd",
+  "notes": "DENEME: 2.4.1 geri cekildi (ekran kararip gelmiyordu). Karartma guvenli yontemle: kontrast 0 + yarim piksel."
 }
