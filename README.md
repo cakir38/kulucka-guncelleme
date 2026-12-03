@@ -1,1 +1,46 @@
 # kulucka-guncelleme
+
+Kuluçka kontrol kartlarının (CKR_KULUCKA / GRAY_INCUBATION) **internetten onaylı güncelleme** kanalları.
+Burada yalnızca yazılım dosyaları (`.bin`) ve kanal dosyaları (`manifest.json`) durur; **kaynak kod yok**.
+
+## Kanallar
+
+| Klasör | Kimin | Hangi yazılım |
+|---|---|---|
+| `CKR_KULUCKA/` | **Mehmet'in deneme kanalı** | CKR yazılımı (2.2.4 ve sonrası) |
+| `musteri/GRAY_INCUBATION/` | **Gray müşteri kanalı** | Gray yazılımı (2.2.4 ve sonrası) |
+| `musteri/CKR_KULUCKA/` | ÇAKIR markalı müşteriler | henüz kullanılmıyor |
+
+Her kanalda: `manifest.json` (en son sürüm) + o sürümün `.bin` dosyası.
+
+## Cihaz nasıl çalışır?
+
+- WiFi'ye bağlandıktan 2 dk sonra ve sonra 12 saatte bir **kendi kanalının** `manifest.json` dosyasına bakar.
+- Daha yeni sürüm varsa OLED'de ve web arayüzünde **"Yeni sürüm var"** yazar. **Kullanıcı onaylamadan yüklemez.**
+- Onaylanınca dosyayı indirir, boyutunu ve SHA-256 kodunu doğrular. Tutmazsa hiçbir şey değişmez.
+- Soğutma, çevirme ya da alarm sürerken yükleme yapılmaz. Isıtma kontrolü indirme sırasında da sürer.
+- Yeni yazılım ilk 5 dk sorunsuz çalışmazsa (çökme, yeniden başlama) cihaz **eski sürüme kendiliğinden döner**.
+- Manifest'teki `device` alanı cihazın adıyla aynı değilse yüklemez: Gray cihazına CKR yazılımı gitmez.
+
+## Yeni sürüm yayınlama (sıra önemli)
+
+1. **Önce deneme kanalı:** yeni CKR bin'ini `CKR_KULUCKA/` kanalına koy, kendi cihazında dene.
+2. **Sonra müşteri:** sorun yoksa aynı sürümün Gray bin'ini `musteri/GRAY_INCUBATION/` kanalına koy.
+
+Dosyaları koymak için:
+
+```
+python3 araclar/yayinla.py <bin_dosyasi> <kanal> <surum> "<kisa not>"
+```
+
+Araç bin'i kanal klasörüne kopyalar, `manifest.json`'u yazar ve bin'in içinde doğru cihaz adı ile sürüm
+numarası olduğunu kontrol eder. Değişiklik `main` dalına girdiği anda cihazlar görür (GitHub önbelleği
+yüzünden birkaç dakika gecikebilir).
+
+> Bir kanaldaki sürümü **geri almak** için manifest'i eski sürüme döndürmek yetmez: cihazlar yalnızca
+> daha YENİ sürüm numarasını yükler. Sorunlu bir sürümün düzeltmesini bir üst numarayla yayınlayın.
+
+## İlk kurulum
+
+2.2.4'ten eski yazılımı olan cihazda güncelleme özelliği yoktur: bu cihazlara 2.2.4 **bir kez elle** yüklenir
+(web arayüzü › Sistem › Bakım ve güncelleme › Güncelleme sayfası, `/update`). Sonrası bu kanaldan gelir.
