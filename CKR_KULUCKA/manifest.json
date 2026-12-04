@@ -1,8 +1,8 @@
 {
   "device": "CKR_KULUCKA",
-  "version": "2.4.2",
-  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v2.4.2.bin",
-  "size": 1546672,
-  "sha256": "14c228a1f431331499567c7805c7a619b45b3cd376b73122165ba233a4537dbd",
-  "notes": "DENEME: 2.4.1 geri cekildi (ekran kararip gelmiyordu). Karartma guvenli yontemle: kontrast 0 + yarim piksel."
+  "version": "2.5.0",
+  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v2.5.0.bin",
+  "size": 1546800,
+  "sha256": "a6d7dba49fe04bf575d50805fa0ccf93f26866d9060804fba910e7180eb64148",
+  "notes": "Emniyet siniri duzeltmeleri: 41,5 C'de sogutma cikisi da acilir; susturulmus alarmda KRITIK ses hemen baslar."
 }
