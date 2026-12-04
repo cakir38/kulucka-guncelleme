@@ -1,8 +1,8 @@
 {
   "device": "CKR_KULUCKA",
-  "version": "2.5.1",
-  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v2.5.1.bin",
-  "size": 1547072,
-  "sha256": "4eaac0eb7b8aa3846d507d1884ee79e47b8ad79bf192c9de143bcfeb82b04c42",
-  "notes": "Sogutma bitti onayi: PSH ya da ONAY basili tut (kisa basis onaylamaz, PSH 2x isik calisir). Web'de elle guncelleme linki kaldirildi."
+  "version": "2.5.2",
+  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v2.5.2.bin",
+  "size": 1547168,
+  "sha256": "b534992d0c236aa47dff07e48f5f17b90bee260fb2473823b092cda39e7c6edf",
+  "notes": "Sogutma bitti beklemesinde fan da calisir: kabin sogutma sicakliginin 0,5 C ustune cikarsa fan sogutur."
 }
