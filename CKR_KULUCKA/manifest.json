@@ -1,8 +1,8 @@
 {
   "device": "CKR_KULUCKA",
-  "version": "2.5.0",
-  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v2.5.0.bin",
-  "size": 1546800,
-  "sha256": "a6d7dba49fe04bf575d50805fa0ccf93f26866d9060804fba910e7180eb64148",
-  "notes": "Emniyet siniri duzeltmeleri: 41,5 C'de sogutma cikisi da acilir; susturulmus alarmda KRITIK ses hemen baslar."
+  "version": "2.5.1",
+  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v2.5.1.bin",
+  "size": 1547072,
+  "sha256": "4eaac0eb7b8aa3846d507d1884ee79e47b8ad79bf192c9de143bcfeb82b04c42",
+  "notes": "Sogutma bitti onayi: PSH ya da ONAY basili tut (kisa basis onaylamaz, PSH 2x isik calisir). Web'de elle guncelleme linki kaldirildi."
 }
