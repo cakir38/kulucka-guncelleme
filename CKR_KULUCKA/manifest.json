@@ -1,8 +1,8 @@
 {
   "device": "CKR_KULUCKA",
-  "version": "2.5.5",
-  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v2.5.5.bin",
-  "size": 1544608,
-  "sha256": "272e5bb1dba2f1b7230e306aa4976b31ffcfc2fb525f55bbc0a9fdb49c401adb",
-  "notes": "Kritik alarm susmaz; resetten sonra alarm gecikmesi yok; sogutma sonrasi yersiz alarm yok; WiFi donmasi yok; ekranda ortalama."
+  "version": "2.5.6",
+  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v2.5.6.bin",
+  "size": 1547312,
+  "sha256": "56d71ac62e63d73073ddb8893a5316588ed9780de50be59719152476c7de8f43",
+  "notes": "Ogrenilen isi ihtiyaci korunur (guncellemeden sonra isi dusmez); alarm siniri hedefle tutarli; cevirme roleleri guvenli."
 }
