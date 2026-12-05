@@ -1,8 +1,8 @@
 {
   "device": "GRAY_INCUBATION",
-  "version": "2.4.2",
-  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/musteri/GRAY_INCUBATION/GRAY_INCUBATION_v2.4.2.bin",
-  "size": 1546672,
-  "sha256": "32fd87873589c91be483ba03597b7cdf6cfe0ad1b43dae67b2e035beeaa1b344",
-  "notes": "2.4.1 duzeltmesi: oto karartmadan sonra ekran geri geliyor (guvenli karartma: kontrast 0 + yarim piksel)."
+  "version": "2.5.2",
+  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/musteri/GRAY_INCUBATION/GRAY_INCUBATION_v2.5.2.bin",
+  "size": 1547168,
+  "sha256": "39dee273cdff63167396b326ca0e9c2c913f7f1ddb759dfd1c3229d876877317",
+  "notes": "Emniyet siniri duzeltmeleri; sogutma bitti onayi tusa basili tutarak; onay beklerken kabin isinirsa fan calisir."
 }
