@@ -1,8 +1,8 @@
 {
   "device": "CKR_KULUCKA",
-  "version": "2.5.2",
-  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v2.5.2.bin",
-  "size": 1547168,
-  "sha256": "b534992d0c236aa47dff07e48f5f17b90bee260fb2473823b092cda39e7c6edf",
-  "notes": "Sogutma bitti beklemesinde fan da calisir: kabin sogutma sicakliginin 0,5 C ustune cikarsa fan sogutur."
+  "version": "2.5.5",
+  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v2.5.5.bin",
+  "size": 1544608,
+  "sha256": "272e5bb1dba2f1b7230e306aa4976b31ffcfc2fb525f55bbc0a9fdb49c401adb",
+  "notes": "Kritik alarm susmaz; resetten sonra alarm gecikmesi yok; sogutma sonrasi yersiz alarm yok; WiFi donmasi yok; ekranda ortalama."
 }
