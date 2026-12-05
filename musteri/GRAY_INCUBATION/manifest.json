@@ -1,8 +1,8 @@
 {
   "device": "GRAY_INCUBATION",
-  "version": "2.5.2",
-  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/musteri/GRAY_INCUBATION/GRAY_INCUBATION_v2.5.2.bin",
-  "size": 1547168,
-  "sha256": "39dee273cdff63167396b326ca0e9c2c913f7f1ddb759dfd1c3229d876877317",
-  "notes": "Emniyet siniri duzeltmeleri; sogutma bitti onayi tusa basili tutarak; onay beklerken kabin isinirsa fan calisir."
+  "version": "2.5.5",
+  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/musteri/GRAY_INCUBATION/GRAY_INCUBATION_v2.5.5.bin",
+  "size": 1544608,
+  "sha256": "1d37207bdb88d992694009ae59b264f8de208a8463a17099b867cd9c3cecf19a",
+  "notes": "Kritik alarm susmaz; resetten sonra alarm gecikmesi yok; sogutma sonrasi yersiz alarm yok; WiFi donmasi yok; ekranda ortalama."
 }
