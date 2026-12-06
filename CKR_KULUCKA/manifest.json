@@ -1,8 +1,8 @@
 {
   "device": "CKR_KULUCKA",
-  "version": "3.0.0",
-  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v3.0.0.bin",
-  "size": 1566896,
-  "sha256": "76db89fab1e13c27e1a303ba41b422155d914b0891843684d31cc2832be61984",
-  "notes": "PREMIUM: Cikim gecisi - 18. gun isi/nem 12 saatte kademeli gecer (0=kapali). Guncelleme yazisi 5 sn, sonra alt satirda."
+  "version": "3.0.1",
+  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v3.0.1.bin",
+  "size": 1567200,
+  "sha256": "6adaf2d526db4ca327645a346f9aab23dc301de890062026a472236b281829a5",
+  "notes": "PREMIUM: Cikim gecisi ac/kapa + sure, erken donem kaldirildi, sogutma onayi beklerken sure ve cubuk."
 }
