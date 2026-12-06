@@ -1,8 +1,8 @@
 {
   "device": "GRAY_INCUBATION",
-  "version": "2.5.7",
-  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/musteri/GRAY_INCUBATION/GRAY_INCUBATION_v2.5.7.bin",
-  "size": 1549872,
-  "sha256": "3b9e7138031670959647687d0b20622829ba239867cd2306f3c254fb890123ff",
-  "notes": "Guncellemeden sonra isi dusmez; alarm siniri hedefle tutarli; cevirme roleleri guvenli; guncellendi bildirimi."
+  "version": "2.5.9",
+  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/musteri/GRAY_INCUBATION/GRAY_INCUBATION_v2.5.9.bin",
+  "size": 1562976,
+  "sha256": "bfc56727cc1b68b2ba61ae4c09897f604b9e2505a3c526de063c56d0281200ef",
+  "notes": "Kapak acilip kapaninca isi daha hizli ve tasmadan toparlanir. CSV kaydina olay sutunu (alarm, cikim, acilis) ve surum bilgisi eklendi."
 }
