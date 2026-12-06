@@ -1,8 +1,8 @@
 {
   "device": "CKR_KULUCKA",
-  "version": "2.5.9",
-  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v2.5.9.bin",
-  "size": 1562976,
-  "sha256": "98827a7268aba72759ef947e8faec2ba1f7e565ab573b9f06a856ad7062f0767",
-  "notes": "CSV kaydina Olay sutunu ve surum bilgisi (sogutma, alarm, cikim, hedef degisikligi, acilis). Kontrol mantigi ayni."
+  "version": "2.6.0",
+  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v2.6.0.bin",
+  "size": 1565072,
+  "sha256": "df972917a172380a4fd6917ca972c861134497e50e53c1c8ff19ff8c46acc3da",
+  "notes": "Cikim gecisi: 18. gun isi/nem 12 saatte kademeli gecer (0=hemen). Guncelleme yazisi 5 sn, sonra alt satirda kalir."
 }
