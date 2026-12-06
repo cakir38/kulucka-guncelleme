@@ -1,8 +1,8 @@
 {
   "device": "CKR_KULUCKA",
-  "version": "2.6.0",
-  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v2.6.0.bin",
-  "size": 1565072,
-  "sha256": "df972917a172380a4fd6917ca972c861134497e50e53c1c8ff19ff8c46acc3da",
-  "notes": "Cikim gecisi: 18. gun isi/nem 12 saatte kademeli gecer (0=hemen). Guncelleme yazisi 5 sn, sonra alt satirda kalir."
+  "version": "2.6.1",
+  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v2.6.1.bin",
+  "size": 1566656,
+  "sha256": "84b20645c205d70f0faccb1dc9044c5ecfddfd4be3d7e7bd2726f1e1901c7889",
+  "notes": "Cikim gecisi: 18. gun isi/nem 12 saatte kademeli gecer (0=kapali). Guncelleme yazisi 5 sn, sonra alt satirda kalir."
 }
