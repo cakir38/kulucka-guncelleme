@@ -1,8 +1,8 @@
 {
   "device": "CKR_KULUCKA",
-  "version": "2.5.7",
-  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v2.5.7.bin",
-  "size": 1549872,
-  "sha256": "5224ec306e74b7e9537796aa5d20e98926d689186851214d2c9f520b2b751d2d",
-  "notes": "Guncellemeden sonra ekranda ve webde 'Yazilim guncellendi' bildirimi; eski surume donulurse de bildirir."
+  "version": "2.5.8",
+  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v2.5.8.bin",
+  "size": 1557600,
+  "sha256": "969ec65fa5130ae6732b754809f7922c52db4500e78dfe5e21c2a588429c5e5d",
+  "notes": "Sogutmada gecen sure ve Son Sogutma raporu; sogutma ve kapak acma sonrasi isi daha hizli toparlanir."
 }
