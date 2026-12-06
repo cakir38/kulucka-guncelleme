@@ -1,8 +1,8 @@
 {
   "device": "CKR_KULUCKA",
-  "version": "2.5.8",
-  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v2.5.8.bin",
-  "size": 1557600,
-  "sha256": "969ec65fa5130ae6732b754809f7922c52db4500e78dfe5e21c2a588429c5e5d",
-  "notes": "Sogutmada gecen sure ve Son Sogutma raporu; sogutma ve kapak acma sonrasi isi daha hizli toparlanir."
+  "version": "2.5.9",
+  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v2.5.9.bin",
+  "size": 1562976,
+  "sha256": "98827a7268aba72759ef947e8faec2ba1f7e565ab573b9f06a856ad7062f0767",
+  "notes": "CSV kaydina Olay sutunu ve surum bilgisi (sogutma, alarm, cikim, hedef degisikligi, acilis). Kontrol mantigi ayni."
 }
