@@ -1,8 +1,8 @@
 {
   "device": "CKR_KULUCKA",
-  "version": "3.0.2",
-  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v3.0.2.bin",
-  "size": 1567536,
-  "sha256": "64fafe8390b7f8aca77ca02c3a6c590a859719f6515afa75e9e6e0bc697b68ad",
-  "notes": "Duzeltme: Kulucka > Durum ekraninda tek tusla gun sayaci sifirlanmiyor, once onay soruluyor."
+  "version": "3.0.3",
+  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v3.0.3.bin",
+  "size": 1568432,
+  "sha256": "dcff0fc162d1abf490f53c823e5a496f7fd61de63fa346e2b92db79abf4b9f4e",
+  "notes": "Demo: yeni OLED menu duzeni (6 ana madde, Kulucka > Cikim, Simdi Cevir/Sogut ustte, sogutma saati tek satir)."
 }
