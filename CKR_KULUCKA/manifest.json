@@ -1,8 +1,8 @@
 {
   "device": "CKR_KULUCKA",
-  "version": "3.0.1",
-  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v3.0.1.bin",
-  "size": 1567200,
-  "sha256": "6adaf2d526db4ca327645a346f9aab23dc301de890062026a472236b281829a5",
-  "notes": "PREMIUM: Cikim gecisi ac/kapa + sure, erken donem kaldirildi, sogutma onayi beklerken sure ve cubuk."
+  "version": "3.0.2",
+  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v3.0.2.bin",
+  "size": 1567536,
+  "sha256": "64fafe8390b7f8aca77ca02c3a6c590a859719f6515afa75e9e6e0bc697b68ad",
+  "notes": "Duzeltme: Kulucka > Durum ekraninda tek tusla gun sayaci sifirlanmiyor, once onay soruluyor."
 }
