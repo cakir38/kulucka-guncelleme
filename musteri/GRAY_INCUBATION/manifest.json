@@ -1,8 +1,8 @@
 {
   "device": "GRAY_INCUBATION",
-  "version": "2.5.9",
-  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/musteri/GRAY_INCUBATION/GRAY_INCUBATION_v2.5.9.bin",
-  "size": 1562976,
-  "sha256": "bfc56727cc1b68b2ba61ae4c09897f604b9e2505a3c526de063c56d0281200ef",
-  "notes": "Kapak acilip kapaninca isi daha hizli ve tasmadan toparlanir. CSV kaydina olay sutunu (alarm, cikim, acilis) ve surum bilgisi eklendi."
+  "version": "2.5.10",
+  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/musteri/GRAY_INCUBATION/GRAY_INCUBATION_v2.5.10.bin",
+  "size": 1563296,
+  "sha256": "53e3758c0321909b0ec022c7c61143a1c8d049de10769feb850a36210a01ad1d",
+  "notes": "Kulucka > Durum ekraninda dugmeye basinca gun sayaci artik hemen sifirlanmaz, once sorar. Baska degisiklik yok."
 }
