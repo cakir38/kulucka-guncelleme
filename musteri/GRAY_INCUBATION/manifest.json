@@ -1,8 +1,8 @@
 {
   "device": "GRAY_INCUBATION",
-  "version": "2.5.10",
-  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/musteri/GRAY_INCUBATION/GRAY_INCUBATION_v2.5.10.bin",
-  "size": 1563296,
-  "sha256": "53e3758c0321909b0ec022c7c61143a1c8d049de10769feb850a36210a01ad1d",
-  "notes": "Kulucka > Durum ekraninda dugmeye basinca gun sayaci artik hemen sifirlanmaz, once sorar. Baska degisiklik yok."
+  "version": "3.0.3",
+  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/musteri/GRAY_INCUBATION/GRAY_INCUBATION_v3.0.3.bin",
+  "size": 1568416,
+  "sha256": "794e0cf53032fb255b31474469589630bad2c1431950e0c1fae4b52d4fab03be",
+  "notes": "Cikim gecisi (kademeli), yeni 6 maddelik menu, sogutma onay suresi. Ayarlar ve kulucka gunu korunur."
 }
