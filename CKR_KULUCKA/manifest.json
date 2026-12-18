@@ -1,8 +1,8 @@
 {
   "device": "CKR_KULUCKA",
-  "version": "3.0.6",
-  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v3.0.6.bin",
-  "size": 1570976,
-  "sha256": "4ac443e812aef4668543814376b10a0dde695fab7cab4b8bf50150e16d0f8853",
-  "notes": "Sensor fisi cikinca yeniden baslama duzeldi; sure dolunca G21+1; Seri No web ve CSV'de; iki 3.0.5 birlesti."
+  "version": "3.0.9",
+  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v3.0.9.bin",
+  "size": 1572704,
+  "sha256": "21cc61861ca3d83b15e6081a91517e29d307e41c325d0310d6d03b8b53881698",
+  "notes": "Sogutma hedefe yakin ayarda baslamaz (en az 1,5C alti); sensor GPIO9/GPIO7 kendisi bulunur; /update yarim kalma ve yanlis dosya korumasi."
 }
