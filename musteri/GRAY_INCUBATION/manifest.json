@@ -1,8 +1,8 @@
 {
   "device": "GRAY_INCUBATION",
-  "version": "3.0.3",
-  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/musteri/GRAY_INCUBATION/GRAY_INCUBATION_v3.0.3.bin",
-  "size": 1568416,
-  "sha256": "794e0cf53032fb255b31474469589630bad2c1431950e0c1fae4b52d4fab03be",
-  "notes": "Cikim gecisi (kademeli), yeni 6 maddelik menu, sogutma onay suresi. Ayarlar ve kulucka gunu korunur."
+  "version": "3.0.9",
+  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/musteri/GRAY_INCUBATION/GRAY_INCUBATION_v3.0.9.bin",
+  "size": 1572704,
+  "sha256": "6504204e45848da29ccb22c5ceccc4a47bc9f1513d500b079d3b69b2e6e1189b",
+  "notes": "Sensor fisi cikinca yeniden baslama duzeltildi; sogutma hedefe yakin ayarda baslamaz; yukleme korumasi. Ayarlar ve kulucka gunu korunur."
 }
