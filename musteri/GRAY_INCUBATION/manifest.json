@@ -1,8 +1,8 @@
 {
   "device": "GRAY_INCUBATION",
-  "version": "3.0.9",
-  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/musteri/GRAY_INCUBATION/GRAY_INCUBATION_v3.0.9.bin",
-  "size": 1572704,
-  "sha256": "6504204e45848da29ccb22c5ceccc4a47bc9f1513d500b079d3b69b2e6e1189b",
-  "notes": "Sensor fisi cikinca yeniden baslama duzeltildi; sogutma hedefe yakin ayarda baslamaz; yukleme korumasi. Ayarlar ve kulucka gunu korunur."
+  "version": "3.0.10",
+  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/musteri/GRAY_INCUBATION/GRAY_INCUBATION_v3.0.10.bin",
+  "size": 1604000,
+  "sha256": "f8dcf3e0bc3277114638e12b23732397348480b6529bef6ee00a4c0bf04ed9b8",
+  "notes": "Sade web sayfasi ve kayit; ekran kararinca buyuk sicaklik ve nem; guvenlik iyilestirmesi. Ayarlar ve kulucka gunu korunur."
 }
