@@ -1,8 +1,8 @@
 {
   "device": "CKR_KULUCKA",
-  "version": "3.0.9",
-  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v3.0.9.bin",
-  "size": 1572704,
-  "sha256": "21cc61861ca3d83b15e6081a91517e29d307e41c325d0310d6d03b8b53881698",
-  "notes": "Sogutma hedefe yakin ayarda baslamaz (en az 1,5C alti); sensor GPIO9/GPIO7 kendisi bulunur; /update yarim kalma ve yanlis dosya korumasi."
+  "version": "3.0.10",
+  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v3.0.10.bin",
+  "size": 1604000,
+  "sha256": "1764cbfa59857c8d744b5a0b767832f696ddb077f489df2842d8b8ecb92c9a1c",
+  "notes": "Servis girisi, sade web sayfasi ve kayit, kararan ekranda buyuk isi/nem, yukleme guvenligi. Ayarlar ve kulucka gunu korunur."
 }
