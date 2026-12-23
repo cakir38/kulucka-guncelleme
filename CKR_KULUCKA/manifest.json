@@ -1,8 +1,8 @@
 {
   "device": "CKR_KULUCKA",
-  "version": "3.0.10",
-  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v3.0.10.bin",
-  "size": 1604000,
-  "sha256": "1764cbfa59857c8d744b5a0b767832f696ddb077f489df2842d8b8ecb92c9a1c",
-  "notes": "Servis girisi, sade web sayfasi ve kayit, kararan ekranda buyuk isi/nem, yukleme guvenligi. Ayarlar ve kulucka gunu korunur."
+  "version": "3.0.11",
+  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v3.0.11.bin",
+  "size": 1606032,
+  "sha256": "81e2446953662662ec61344f145af64b56d104109861d04b2480f5438b30dfae",
+  "notes": "Alarm duzeltmeleri, hayvan degerleri guncellendi, nem histerezisi 1, ekran duzeltmeleri. Ayarlar ve kulucka gunu korunur."
 }
