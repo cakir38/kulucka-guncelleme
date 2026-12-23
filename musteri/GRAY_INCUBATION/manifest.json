@@ -1,8 +1,8 @@
 {
   "device": "GRAY_INCUBATION",
-  "version": "3.0.10",
-  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/musteri/GRAY_INCUBATION/GRAY_INCUBATION_v3.0.10.bin",
-  "size": 1604000,
-  "sha256": "f8dcf3e0bc3277114638e12b23732397348480b6529bef6ee00a4c0bf04ed9b8",
-  "notes": "Sade web sayfasi ve kayit; ekran kararinca buyuk sicaklik ve nem; guvenlik iyilestirmesi. Ayarlar ve kulucka gunu korunur."
+  "version": "3.0.11",
+  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/musteri/GRAY_INCUBATION/GRAY_INCUBATION_v3.0.11.bin",
+  "size": 1606016,
+  "sha256": "667d337ddd232c39ba0399916b59cb098359fae54b556ea2a729781561afbe14",
+  "notes": "Alarm duzeltmeleri, hayvan degerleri guncellendi, nem histerezisi 1, ekran duzeltmeleri. Ayarlar ve kulucka gunu korunur."
 }
