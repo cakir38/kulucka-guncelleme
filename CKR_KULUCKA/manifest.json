@@ -1,8 +1,8 @@
 {
   "device": "CKR_KULUCKA",
-  "version": "3.0.11",
-  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v3.0.11.bin",
-  "size": 1606032,
-  "sha256": "81e2446953662662ec61344f145af64b56d104109861d04b2480f5438b30dfae",
-  "notes": "Alarm duzeltmeleri, hayvan degerleri guncellendi, nem histerezisi 1, ekran duzeltmeleri. Ayarlar ve kulucka gunu korunur."
+  "version": "3.0.12",
+  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v3.0.12.bin",
+  "size": 1607856,
+  "sha256": "c5b28f4211ee5dee9137896964c5b712ba9f2bba483472ca2737b66de75c2502",
+  "notes": "Web sayi kutulari ve kalibrasyon duzeltildi: bos kutu ya da virgul yanlis deger kaydetmez. Ayarlar ve kulucka gunu korunur."
 }
