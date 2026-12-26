@@ -1,8 +1,8 @@
 {
   "device": "GRAY_INCUBATION",
-  "version": "3.0.12",
-  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/musteri/GRAY_INCUBATION/GRAY_INCUBATION_v3.0.12.bin",
-  "size": 1607840,
-  "sha256": "59eaa641d696c68a15f3a43fdfb7ebfa29f0e3c4feac8213099f5a8946ba90db",
-  "notes": "Web sayi kutulari ve kalibrasyon duzeltildi: bos kutu ya da virgul yanlis deger kaydetmez. Ayarlar ve kulucka gunu korunur."
+  "version": "3.0.13",
+  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/musteri/GRAY_INCUBATION/GRAY_INCUBATION_v3.0.13.bin",
+  "size": 1608096,
+  "sha256": "ced2d06d348feb7dc762be217fc50312dc42fd535fe6b89e17a5fdde25d63e0a",
+  "notes": "Web sayi kutularinda duzeltmeler. Isi, nem ve alarm kontrolu ayni. Ayarlar ve kulucka gunu korunur. Cikim gunlerinde yuklemeyin."
 }
