@@ -1,8 +1,9 @@
 {
   "device": "CKR_KULUCKA",
-  "version": "3.1.1",
-  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v3.1.1.bin",
-  "size": 1662304,
-  "sha256": "e03c35d86b584f312679d2dfbf8a7e41a9c487c85999f9779ab92739a85d040a",
-  "notes": "TELEGRAM surumu (kapali gelir): internet kesinti bilgisi, suren alarm, /start, bellek. Isi, nem ve alarm kontrolu ayni. Ayarlar korunur."
+  "variant": "TLGRM",
+  "version": "3.2.0",
+  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA_TLGRM/CKR_KULUCKA_TLGRM_v3.2.0.bin",
+  "size": 1682448,
+  "sha256": "543e30d0242f9769474aabe1f06234cf7e1b4243b0dd9cea9b13aa963e85cd6e",
+  "notes": "TELEGRAM'LI surum, Telegram'siz cihaza yukleme. 26 duzeltme. Once yumurtasiz dene, cikim gunlerinde yukleme. Ayarlar ve gun korunur."
 }

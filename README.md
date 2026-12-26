@@ -7,11 +7,21 @@ Burada yalnızca yazılım dosyaları (`.bin`) ve kanal dosyaları (`manifest.js
 
 | Klasör | Kimin | Hangi yazılım |
 |---|---|---|
-| `CKR_KULUCKA/` | **Mehmet'in deneme kanalı** | CKR yazılımı (2.2.4 ve sonrası) |
+| `CKR_KULUCKA/` | **Mehmet'in deneme kanalı** | CKR yazılımı (2.2.4 ve sonrası). Şu an Telegram'lı 3.2.0'ı gösterir (aşağıya bakın) |
+| `CKR_KULUCKA_TLGRM/` | Telegram'lı sürümün kendi kanalı | CKR TLGRM yazılımı (3.2.0 ve sonrası buraya bakar) |
 | `musteri/GRAY_INCUBATION/` | **Gray müşteri kanalı** | Gray yazılımı (2.2.4 ve sonrası) |
 | `musteri/CKR_KULUCKA/` | ÇAKIR markalı müşteriler | henüz kullanılmıyor |
 
 Her kanalda: `manifest.json` (en son sürüm) + o sürümün `.bin` dosyası.
+
+### Telegram'lı ve Telegram'sız sürüm
+
+İkisi aynı numarayı taşır, bu yüzden kanalları ayrıdır ve `manifest.json` içinde `variant` yazar (`TLGRM` / `STANDART`).
+3.2.0 ve sonrası, kanalda başka çeşit görürse yüklemez. Telegram'lı dosya Gray ve müşteri kanallarına konmaz.
+
+Geçiş (3.2.0): 3.1.x Telegram'lı cihazlar hâlâ `CKR_KULUCKA/` kanalına bakar. Güncellemeyi görebilsinler diye Telegram'lı 3.2.0
+o kanalda da gösterilir; yükledikten sonra kendi kanallarına bakarlar. **3.0.x Telegram'sız cihaz `variant` alanını okumaz:** o kanala
+bakıyorsa Telegram'lı sürümü o da görür, onaylanmamalıdır.
 
 ## Cihaz nasıl çalışır?
 

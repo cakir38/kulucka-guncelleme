@@ -1,0 +1,9 @@
+{
+  "device": "CKR_KULUCKA",
+  "variant": "TLGRM",
+  "version": "3.2.0",
+  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA_TLGRM/CKR_KULUCKA_TLGRM_v3.2.0.bin",
+  "size": 1682448,
+  "sha256": "543e30d0242f9769474aabe1f06234cf7e1b4243b0dd9cea9b13aa963e85cd6e",
+  "notes": "TELEGRAM'LI surum, Telegram'siz cihaza yukleme. 26 duzeltme. Once yumurtasiz dene, cikim gunlerinde yukleme. Ayarlar ve gun korunur."
+}
