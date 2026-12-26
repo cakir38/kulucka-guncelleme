@@ -1,8 +1,8 @@
 {
   "device": "CKR_KULUCKA",
-  "version": "3.0.13",
-  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v3.0.13.bin",
-  "size": 1608112,
-  "sha256": "b434171995cd5e9d3a55904f8363e10a7c197969be35aba02e897b64c7f936f3",
-  "notes": "Web sayi kutularinda denetimde bulunan duzeltmeler. Isi, nem ve alarm kontrolu ayni. Ayarlar ve kulucka gunu korunur."
+  "version": "3.1.1",
+  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/CKR_KULUCKA/CKR_KULUCKA_v3.1.1.bin",
+  "size": 1662304,
+  "sha256": "e03c35d86b584f312679d2dfbf8a7e41a9c487c85999f9779ab92739a85d040a",
+  "notes": "TELEGRAM surumu (kapali gelir): internet kesinti bilgisi, suren alarm, /start, bellek. Isi, nem ve alarm kontrolu ayni. Ayarlar korunur."
 }
