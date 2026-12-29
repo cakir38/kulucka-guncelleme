@@ -1,8 +1,9 @@
 {
   "device": "GRAY_INCUBATION",
-  "version": "3.0.13",
-  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/musteri/GRAY_INCUBATION/GRAY_INCUBATION_v3.0.13.bin",
-  "size": 1608096,
-  "sha256": "ced2d06d348feb7dc762be217fc50312dc42fd535fe6b89e17a5fdde25d63e0a",
-  "notes": "Web sayi kutularinda duzeltmeler. Isi, nem ve alarm kontrolu ayni. Ayarlar ve kulucka gunu korunur. Cikim gunlerinde yuklemeyin."
+  "variant": "STANDART",
+  "version": "3.2.0",
+  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/musteri/GRAY_INCUBATION/GRAY_INCUBATION_v3.2.0.bin",
+  "size": 1631856,
+  "sha256": "570311d3ae596e18d75f71a73ebe8adae52065b4cfd2105264e62be37fc3492f",
+  "notes": "26 duzeltme. Manuel'de de cikim ayari uygulanir, once kontrol edin. Cikim gunlerinde yuklemeyin. Ayarlar ve kulucka gunu korunur."
 }
