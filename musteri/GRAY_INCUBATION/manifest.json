@@ -1,9 +1,9 @@
 {
   "device": "GRAY_INCUBATION",
   "variant": "STANDART",
-  "version": "3.2.0",
-  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/musteri/GRAY_INCUBATION/GRAY_INCUBATION_v3.2.0.bin",
-  "size": 1631856,
-  "sha256": "570311d3ae596e18d75f71a73ebe8adae52065b4cfd2105264e62be37fc3492f",
-  "notes": "26 duzeltme. Manuel'de de cikim ayari uygulanir, once kontrol edin. Cikim gunlerinde yuklemeyin. Ayarlar ve kulucka gunu korunur."
+  "version": "3.2.1",
+  "url": "https://raw.githubusercontent.com/cakir38/kulucka-guncelleme/main/musteri/GRAY_INCUBATION/GRAY_INCUBATION_v3.2.1.bin",
+  "size": 1644144,
+  "sha256": "2d99676885aea6767bd2f463f24e2bae476e4f2b08b8ea6da9c551ef2243cfee",
+  "notes": "Alarm yalniz orta tusa 1 sn basinca susar. Manuel'de cikim ayari uygulanir, kontrol edin. Cikim gunlerinde yuklemeyin. Ayarlar ve gun korunur."
 }
