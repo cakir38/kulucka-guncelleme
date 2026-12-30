@@ -9,6 +9,8 @@ Burada yalnızca yazılım dosyaları (`.bin`) ve kanal dosyaları (`manifest.js
 |---|---|---|
 | `CKR_KULUCKA/` | **Mehmet'in deneme kanalı** | CKR yazılımı (2.2.4 ve sonrası). Şu an Telegram'lı 3.2.0'ı gösterir (aşağıya bakın) |
 | `CKR_KULUCKA_TLGRM/` | Telegram'lı sürümün kendi kanalı | CKR TLGRM yazılımı (3.2.0 ve sonrası buraya bakar) |
+| `CKR_KULUCKA_WEB/` | **Mehmet'in deneme kanalı, web'li hat** | CKR WEB OTO BULMA (3.2.11 ve sonrası; makineler birbirini görür) |
+| `CKR_KULUCKA_WEB_TLGRM/` | Web'li hattın Telegram'lısı (deneme) | CKR WEB OTO BULMA TLGRM (3.2.11 ve sonrası) |
 | `musteri/GRAY_INCUBATION/` | **Gray müşteri kanalı** | Gray yazılımı (2.2.4 ve sonrası) |
 | `musteri/CKR_KULUCKA/` | ÇAKIR markalı müşteriler | henüz kullanılmıyor |
 
@@ -22,6 +24,15 @@ Her kanalda: `manifest.json` (en son sürüm) + o sürümün `.bin` dosyası.
 Geçiş (3.2.0): 3.1.x Telegram'lı cihazlar hâlâ `CKR_KULUCKA/` kanalına bakar. Güncellemeyi görebilsinler diye Telegram'lı 3.2.0
 o kanalda da gösterilir; yükledikten sonra kendi kanallarına bakarlar. **3.0.x Telegram'sız cihaz `variant` alanını okumaz:** o kanala
 bakıyorsa Telegram'lı sürümü o da görür, onaylanmamalıdır.
+
+### Düz hat ve web'li hat
+
+Düz sürüm (3.2.0, 3.2.1) ile web'li sürüm (3.2.11: aynı WiFi'daki makineler birbirini görür) **aynı kanala konmaz**. Güncelleme yalnız
+numaraya bakar ve 3.2.1, 3.2.11'den eski sayılır; aynı kanalda olsalar düz sürümlü cihaza web'li sürüm önerilirdi. Web'li hattın kanal
+adlarında `WEB` geçer, `variant` alanı `WEB` ya da `WEB TLGRM`dir.
+
+3.2.9 ve 3.2.10 denemeleri hâlâ düz hattın kanallarına bakar, web'li kanalı görmez: 3.2.11 onlara bir kez dosyadan yüklenir, sonrası bu
+kanallardan gelir.
 
 ## Cihaz nasıl çalışır?
 
