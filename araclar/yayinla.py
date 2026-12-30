@@ -13,6 +13,8 @@ Kullanım:
 Kanallar:
     CKR_KULUCKA               Mehmet'in DENEME kanalı (ÇAKIR, Telegram'sız)
     CKR_KULUCKA_TLGRM         ÇAKIR TLGRM: Telegram'lı sürümün kendi kanalı (v3.2.0'dan beri)
+    CKR_KULUCKA_WEB           Web'li hat (makineler birbirini görür, v3.2.11'den beri): Mehmet'in deneme kanalı, Telegram'sız
+    CKR_KULUCKA_WEB_TLGRM     Web'li hat, Telegram'lı: Mehmet'in deneme kanalı
     musteri/GRAY_INCUBATION   Gray müşteri kanalı (Gray yazılımı)
     musteri/CKR_KULUCKA       ÇAKIR markalı müşteriler (henüz kullanılmıyor)
 
@@ -20,9 +22,12 @@ Cihaz, manifest'teki "device" alanı kendi adıyla aynı değilse yüklemez (CKR
 Bu araç da bin dosyasının içinde doğru cihaz adını ve sürümü arar; tutmazsa durur.
 
 v3.2.0: ÇAKIR'ın iki çeşidi (TLGRM / STANDART) aynı numarayı taşır, güncelleme ise yalnız numaraya bakar. Bu yüzden:
-  - Telegram'lı dosya yalnız CKR_KULUCKA_TLGRM kanalına girer; Gray, müşteri ve deneme kanalına KONMAZ (araç durur).
+  - Telegram'lı dosya yalnız adında TLGRM geçen kanala girer; Gray, müşteri ve düz deneme kanalına KONMAZ (araç durur).
   - Dosyanın içinde yazan güncelleme kanalı, konulan kanalla aynı olmalıdır (deneme dosyası müşteri kanalına gitmesin).
   - manifest'e "variant" yazılır; 3.2.0 ve sonrası başka çeşidi göstermez.
+
+v3.2.11: düz hat (3.2.1) ile web'li hat (3.2.11) aynı kanala KONMAZ: 3.2.1 numara olarak 3.2.11'den eski sayılır, düz sürümlü cihaza web'li
+sürüm önerilirdi. Web'li hattın kanallarında adın içinde WEB geçer. Dosyanın içindeki kanal tutmazsa araç zaten durur.
 
 --gecis (yalnız CKR_KULUCKA_TLGRM ile): 3.1.x TLGRM cihazlar hâlâ CKR_KULUCKA kanalına bakar. Bu seçenek, Telegram'lı sürümün
 manifest'ini CKR_KULUCKA kanalına da yazar; o cihazlar güncellemeyi görür, yükledikten sonra kendi kanallarına bakar.
@@ -33,6 +38,8 @@ import hashlib, json, os, re, shutil, sys
 REPO = "cakir38/kulucka-guncelleme"
 KANALLAR = {"CKR_KULUCKA": ("CKR_KULUCKA", "STANDART"),
             "CKR_KULUCKA_TLGRM": ("CKR_KULUCKA", "TLGRM"),
+            "CKR_KULUCKA_WEB": ("CKR_KULUCKA", "WEB"),
+            "CKR_KULUCKA_WEB_TLGRM": ("CKR_KULUCKA", "WEB TLGRM"),
             "musteri/GRAY_INCUBATION": ("GRAY_INCUBATION", "STANDART"),
             "musteri/CKR_KULUCKA": ("CKR_KULUCKA", "STANDART")}
 GECIS = ("CKR_KULUCKA_TLGRM", "CKR_KULUCKA")      # --gecis: birincinin manifest'i ikinciye de yazılır
@@ -69,9 +76,9 @@ def main():
     if surum.encode() not in veri:
         hata("dosyanın içinde %s sürümü yok: sürüm numarasını kontrol edin" % surum)
     telegramli = b"api.telegram.org" in veri
-    if telegramli and cesit != "TLGRM":
-        hata("bu TELEGRAM'LI sürüm: %s kanalına konmaz (yalnız CKR_KULUCKA_TLGRM)" % kanal)
-    if not telegramli and cesit == "TLGRM":
+    if telegramli and "TLGRM" not in cesit:
+        hata("bu TELEGRAM'LI sürüm: %s kanalına konmaz (yalnız adında TLGRM geçen kanala)" % kanal)
+    if not telegramli and "TLGRM" in cesit:
         hata("bu dosyada Telegram yok: TLGRM kanalına konmaz")
     icteki = set(re.findall(rb"%s/main/([\w/]+)/manifest\.json" % re.escape(REPO.encode()), veri))
     if icteki != {kanal.encode()}:
@@ -82,7 +89,7 @@ def main():
     kok = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     klasor = os.path.join(kok, kanal)
     os.makedirs(klasor, exist_ok=True)
-    ad = "%s%s_v%s.bin" % (cihaz, "_TLGRM" if cesit == "TLGRM" else "", surum)
+    ad = "%s%s_v%s.bin" % (cihaz, "" if cesit == "STANDART" else "_" + cesit.replace(" ", "_"), surum)
     shutil.copyfile(kaynak, os.path.join(klasor, ad))
     manifest = {
         "device": cihaz,
